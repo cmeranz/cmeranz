@@ -1,6 +1,5 @@
-## Hi there 👋
+## Welcome and greetings! 👋
 
-<!--
 My name is Simeran Kaur. 
 
 🎓 I am a full-time Software Engineering student and also a full-time Senior Software Test Engineer working in Fintech.
@@ -17,4 +16,4 @@ My name is Simeran Kaur.
 
 ✨ Fun Fact:
 I'm a psychology nerd who loves understanding how people think and behave.
--->
+
