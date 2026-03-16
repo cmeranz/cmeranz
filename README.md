@@ -1,16 +1,20 @@
 ## Hi there 👋
 
 <!--
-**cmeranz/cmeranz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My name is Simeran Kaur. 
 
-Here are some ideas to get you started:
+🎓 I am a full-time Software Engineering student and also a full-time Senior Software Test Engineer working in Fintech.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+💻 I am interested in:
+- Software Development
+- Human Computer Interaction
+- Artificial Intelligence
+
+📚 In this course I hope to:
+- Improve my coding skills
+- Learn collaborative software development
+- Build real-world projects using GitHub
+
+✨ Fun Fact:
+I'm a psychology nerd who loves understanding how people think and behave.
 -->
